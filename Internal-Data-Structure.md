@@ -43,7 +43,7 @@ id = "JS_Multiselect-" + (Name of Multiselect)
 <pre>
 "Item 1" - A selectable item at level 1 with name="Item 1"
 "Item 2" - A Selectable header at level 1 with name="Item 2"
-    "Value" - The Value returned when Header 2 is selected
+    "Value" - The Value returned when Header 2 is selected // currently not an option
     "Item 2,1" - A selectable item at level 2 with name="Item 2,1"
 "Item 3" - A NON-Selectable header at level 1 with name="Item 3" (Non selectable because it has no value)
     "Item 3,1" - A selectable item at level 2 with name="Item 3,1" (Nested within a Non-Selectable header)
