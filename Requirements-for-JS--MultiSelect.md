@@ -1,0 +1,40 @@
+## Project:
+JS- MultiSelect is a term project for CS435 (Software Engineering) for Srping 2018
+
+**Product Owner :** Amiangshu Bosu  
+**Scrum Master  :** Swathi Kaluvakuri  
+**Team Members  :** James Adam Wasson  
+                Swathi Kaluvakuri  
+                Graham Turner  
+                Indranil Roy  
+                Levsky Alyssa
+## Purpose: 
+The purpose of this wiki is to give a detailed description of the requirements for developing a backwards compatible JavaScript multiselect tool with a novel approach to data display; consolidating other freely available Multiselect features. 
+## Functional Requirements:
+**1. FR1. Data Input:** The developer shall have a multiselect component on the screen that is labeled with a name. The developer shall reference the component by name and provide the data to be inputted into the multiselector. The data will then be stored under the name provided with a reference to the correct multiselector component that the data applies to.  
+
+**2. FR2. Nested Data:** Data can be nested within headings, as specified by the developer, when data is inputted into the system. When displayed, the data will be in a nested format that can either be differentiated in a flat layout (i.e. by color or shading) or in a indented layout. Headings may or may not be selectable, as specified by the developer.  
+
+**3. FR3. Searching Multiselect Items:** A search box shall be within the multiselect component. The user shall be able to type some text into the search box, and as the user is typing, the items in the MultiSelector list will be filtered. The developer shall be given the option to turn off this feature for a given multiselector.
+
+**4. FR4. Multiple Multiselectors on a single webpage:** If the developer chooses to, they can load multiple multiselects onto the screen with separate data, outputs, and configuration options. Each multiselect will have no effect on any other multiselect on the screen.
+
+**5. FR5. Multiple Column Data Display:** The multiselect will be able to expand to multiple columns when space permits it and the developer has turned this feature on.The maximum number of columns will be 3 but can range from 1 column to 3 depending on the space available. 
+
+**6. FR6. Select All option:** If the user checks the select all option ,the multi select component  shall auto check all the items listed under the heading.
+
+**7. FR7. Auto Uncheck Select All option:** If any item is unchecked with in a select-all checked list, the multi select component shall auto uncheck  the checkbox corresponding to the select-all option.
+
+**8. FR8. Sorting Multiselect Items:** The developer will have the option to sort multi select items alphabetically within the hierarchy of the multiselect. Each level of nesting will be sorted separately in order to maintain the nesting structure implemented by the developer.
+
+**9. FR9. Dynamic Resizing of the Multiselector:** The Multiselector will respond quickly to changes in the size of the web page’s display in order to maintain usability. The user will be able to continue to effectively use the Multiselector even when the display is made drastically smaller.
+
+**10. FR10. Styling:** The multiselect component will support easy styling options allowing configurable changes to colors of buttons, fonts, font sizes, nested data elements, hover over item styles, on select item styles, etc.
+
+**11. FR11. Dot notation data input:** The multiselect shall accept Data in the Dot Notation Comma separated format.
+
+**12. FR12. On Select/Deselect Notify Developer:** When a user selects a list item the developers web page should be notified of the change so as to keep track of what the user has or has not selected.
+
+**13. FR13. Popover Multiselector:** The multiselect component shall provide a facility to replace the traditional select box with a popover that will be visible over other components on the screen until the popover is closed.
+
+**14. FR14. On submit selected elements are returned:** When a user submits the form or web page the developer will be able to get the users selection choices. This will give the list elements in a standard data transfer format including the item groupings.
