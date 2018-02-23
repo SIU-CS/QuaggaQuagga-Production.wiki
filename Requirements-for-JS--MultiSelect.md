@@ -38,3 +38,19 @@ The purpose of this wiki is to give a detailed description of the requirements f
 **13. FR13. Popover Multiselector:** The multiselect component shall provide a facility to replace the traditional select box with a popover that will be visible over other components on the screen until the popover is closed.
 
 **14. FR14. On submit selected elements are returned:** When a user submits the form or web page the developer will be able to get the users selection choices. This will give the list elements in a standard data transfer format including the item groupings.
+
+## Non-Functional Requirements:
+**1. NFR1. Browser Compatibility:** This project will be supporting browsers as stated here: “[https://www.w3counter.com/globalstats.php](https://www.w3counter.com/globalstats.php)”
+The Multiselect shall support browsers that are supported by their parent company, e.g. Internet Explorer is supported by Microsoft for version(s) 11 and up “[https://www.microsoft.com/en-us/windowsforbusiness/end-of-ie-support](https://www.microsoft.com/en-us/windowsforbusiness/end-of-ie-support)”
+
+**2. NFR2. Web Component Compatibility:** The multiselect shall have no effect on the usefulness of any other major web component, framework, or API, e.g. JQuery, Angular, React, Google API, ect.
+
+**3. NFR3. Multiselect Load Time:** The multiselect component should load and display all data within 500ms of the page loading given the developer has enabled no option or implemented a restriction on the load speed of the given multiselect component.
+
+**4. NFR4. Scalability of the component:** The multiselect component shall be extendable, maintainable. Using a standard framework supported widely through the community. It shall be published under the MIT license to support increased awareness and continuous improvement of the framework and multiselect component.
+
+**5. NFR5. Multiselect Plug and Play:** The multiselect component shall facilitate easy installation without the need for any extra configurations. But will still allow for multiple configuration options for a more detailed set up.
+
+**6. NFR6. Website conformity:** The multiselect component will be able to blend in with a webpage in terms of color and fonts among other appearance elements of the site given some configurations by the developer. It will be unobtrusive and flow with most other web page components.
+
+**7. NFR7. Searching Accuracy:** The search bar shall have a configurable search accuracy to allow for increased search hit percentages in the case of a misspelled word or phrase. This options shall be configurable by the developer.
