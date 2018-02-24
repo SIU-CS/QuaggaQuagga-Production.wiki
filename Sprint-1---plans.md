@@ -41,9 +41,9 @@
 
 ### FR1 - Data input  
 **Story 1:**  
-As a web developer,  
-I want to be able to input standard Javascript data formats,  
-so that I don't have to restructure my data at runtime.   
+_As a_ web developer,  
+_I want to_ be able to input standard Javascript data formats,  
+_so that_ I don't have to restructure my data at runtime.   
        
 **Acceptance Criteria:** 
  
@@ -64,9 +64,9 @@ Estimation: 5 hours
 James  
 
 **Story 2:**  
-As a web developer,  
-I want to be able to input text data formats,  
-So that I don't have to restructure my text data. 
+_As a_ web developer,  
+_I want to_ be able to input text data formats,  
+_So that_ I don't have to restructure my text data. 
  
 **Acceptance Criteria:**
     
@@ -89,9 +89,9 @@ Dependency: HTML Nodelist
 
 ### FR4 - Multiple multiselectors on one page  
 **Story 3:**  
-As a web developer,  
-I want to have multiple multiselects on one webpage,  
-So that the webpage is clear and understandable.  
+_As a_ web developer,  
+_I want to_ have multiple multiselects on one webpage,  
+_So that_ the webpage is clear and understandable.  
 
 **Acceptance Criteria:**  
 * Given a web page is being developed/enhanced  
@@ -115,9 +115,9 @@ Dependencies: Data cache
 
 ### FR14 -Data output  
 **Story 4:**  
-As a web developer,  
-I want to be able to get the users selection choices when submitted,  
-So that the form/webpage can transmit or use the data  
+_As a_ web developer,  
+_I want to_ be able to get the users selection choices when submitted,  
+_So that_ the form/webpage can transmit or use the data  
 
 **Acceptance Criteria:**  
 
@@ -141,9 +141,9 @@ James
 
 ### FR3 - Searching  
 **Story 5:**  
-As a web developer,  
-I want to be able to turn searching on/off,  
-So that my webpage has a cleaner look  
+_As a_ web developer,  
+_I want to_ be able to turn searching on/off,  
+_So that_ my webpage has a cleaner look  
 
 **Acceptance Criteria:**  
 
@@ -162,9 +162,9 @@ Alyssa
 Dependencies: Data Cache Interface  
 
 **Story 6:**  
-As a user,  
-I want to be able to search the multiselect item list,  
-So that I can find the item I am looking for more easily
+_As a_ user,  
+_I want to_ be able to search the multiselect item list,  
+_So that_ I can find the item I am looking for more easily
   
 **Acceptance Criteria:**
 
@@ -191,9 +191,9 @@ Dependencies: Fuzzy Searching, Text Searching, Data Cache Interface
 
 ### FR2 - Nested Data  
 **Story 7:**  
-As a user,  
-I want my data to be outlined under headings,  
-So that I can find the specific input I'm looking for under more a general heading  
+_As a_ user,  
+_I want my_ data to be outlined under headings,  
+_So that_ I can find the specific input I'm looking for under more a general heading  
 
 **Acceptance Criteria:**
 
@@ -216,9 +216,9 @@ Dependencies: Data Cache Interface
 
 ### FR6 - Select all  
 **Story 8:**  
-As a user,  
-I want to check the select all option,  
-	So that all the items listed will be auto checked with just one click  
+_As a_ user,  
+_I want to_ check the select all option,  
+	_So that_ all the items listed will be auto checked with just one click  
 
 
 **Acceptance Criteria:**  
@@ -244,9 +244,9 @@ Dependencies: Nested Data Display, Data Cache Interface
 
 ### FR7 - Uncheck select all  
 **Story 9:**  
-As a user,  
-I want to uncheck the select all option,  
-	So that all the items listed will be auto unchecked on just one click  
+_As a_ user,  
+_I want to_ uncheck the select all option,  
+	_So that_ all the items listed will be auto unchecked on just one click  
 
 **Acceptance Criteria:**  
 
