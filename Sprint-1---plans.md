@@ -53,7 +53,7 @@ Then ensure that the multiselector accepts  JSON data,  a HTML node list or Java
   
 **Modules:** 
  
-* Javascript Array input    
+* [Javascript Array input](https://github.com/SIU-CS/JS-MultiSelect/issues/26)    
 Estimation: 4 hours  
 Swathi  
 * Javascript JSON input  
@@ -82,7 +82,7 @@ Alyssa
 * XML input  
 Estimation: 6 hours  
 Graham  
-* HTML text input     
+* [HTML text input ](https://github.com/SIU-CS/JS-MultiSelect/issues/27)     
 Estimation: 4 hours  
 Swathi  
 Dependency: HTML Nodelist  
@@ -237,7 +237,7 @@ Then ensure the select all is auto checked
 
 **Modules:**
 
-* Select all checkbox  
+* [Select all checkbox](https://github.com/SIU-CS/JS-MultiSelect/issues/28)  
 Estimation: 4 hours  
 Swathi  
 Dependencies: Nested Data Display, Data Cache Interface  
@@ -261,7 +261,7 @@ Then ensure that the select all checkbox is auto unchecked
 
 **Modules:**
 
-* Uncheck select all checkbox  
+* [uncheck select all checkbox](https://github.com/SIU-CS/JS-MultiSelect/issues/29)  
 Estimation: 4 hours  
 Swathi  
 Dependencies: Nested Data Display, Data Cache Interface                      
