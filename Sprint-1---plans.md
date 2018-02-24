@@ -40,7 +40,7 @@
 
 
 ### FR1 - Data input  
-### Story 1:  
+### [Story 1 ](https://github.com/SIU-CS/JS-MultiSelect/issues/5):  
 _As a_ web developer,  
 _I want to_ be able to input standard Javascript data formats,  
 _so that_ I don't have to restructure my data at runtime.   
@@ -63,7 +63,7 @@ Indranil
 Estimation: 5 hours    
 James  
 
-### Story 2:    
+### [Story 2](https://github.com/SIU-CS/JS-MultiSelect/issues/5):    
 _As a_ web developer,  
 _I want to_ be able to input text data formats,  
 _So that_ I don't have to restructure my text data. 
@@ -88,7 +88,7 @@ Swathi
 Dependency: HTML Nodelist  
 
 ### FR4 - Multiple multiselectors on one page  
-### Story 3:   
+### [Story 3](https://github.com/SIU-CS/JS-MultiSelect/issues/8):   
 _As a_ web developer,  
 _I want to_ have multiple multiselects on one webpage,  
 _So that_ the webpage is clear and understandable.  
@@ -114,7 +114,7 @@ James, Indranil
 Dependencies: Data cache  
 
 ### FR14 -Data output  
-### Story 4:   
+### [Story 4 ](https://github.com/SIU-CS/JS-MultiSelect/issues/18):   
 _As a_ web developer,  
 _I want to_ be able to get the users selection choices when submitted,  
 _So that_ the form/webpage can transmit or use the data  
@@ -140,7 +140,7 @@ Estimation: 8 hours
 James  
 
 ### FR3 - Searching  
-### Story 5:   
+### [Story 5 ](https://github.com/SIU-CS/JS-MultiSelect/issues/7):   
 _As a_ web developer,  
 _I want to_ be able to turn searching on/off,  
 _So that_ my webpage has a cleaner look  
@@ -161,7 +161,7 @@ Estimation: 6 hours
 Alyssa  
 Dependencies: Data Cache Interface  
 
-### Story 6:    
+### [Story 6 ](https://github.com/SIU-CS/JS-MultiSelect/issues/7):    
 _As a_ user,  
 _I want to_ be able to search the multiselect item list,  
 _So that_ I can find the item I am looking for more easily
@@ -190,7 +190,7 @@ Dependencies: Fuzzy Searching, Text Searching, Data Cache Interface
 
 
 ### FR2 - Nested Data  
-### Story 7:    
+### [Story 7 ](https://github.com/SIU-CS/JS-MultiSelect/issues/6):    
 _As a_ user,  
 _I want my_ data to be outlined under headings,  
 _So that_ I can find the specific input I'm looking for under more a general heading  
@@ -215,7 +215,7 @@ James
 Dependencies: Data Cache Interface  
 
 ### FR6 - Select all  
-### Story 8:   
+### [Story 8](https://github.com/SIU-CS/JS-MultiSelect/issues/10):   
 _As a_ user,  
 _I want to_ check the select all option,  
 	_So that_ all the items listed will be auto checked with just one click  
@@ -243,7 +243,7 @@ Swathi
 Dependencies: Nested Data Display, Data Cache Interface  
 
 ### FR7 - Uncheck select all  
-### Story 9:    
+### [Story 9](https://github.com/SIU-CS/JS-MultiSelect/issues/11):    
 _As a_ user,  
 _I want to_ uncheck the select all option,  
 	_So that_ all the items listed will be auto unchecked on just one click  
