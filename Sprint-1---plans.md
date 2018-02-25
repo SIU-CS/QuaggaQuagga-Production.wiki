@@ -1,4 +1,5 @@
 ## Sprint Goal : 
+* Sprint planning meet to comeup with Product Backlog & Sprint Backlog
 * Basic data inputs
 * Basic data outputs
 * Basic look and feel of few requirements
