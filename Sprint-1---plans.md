@@ -22,12 +22,12 @@
 
 | Story | Task   | Estimation | Assignee |
 |---|---|---|---|
-|1| Task 1  - Javascript Array input | 4 | Swathi |
-|1| Task 2  - Javascript JSON input | 3 | Indranil |
-|1| Task 3  - HTML nodelist | 5 | James |
-|2| Task 4  - CSV input| 4 | Alyssa |
-|2| Task 5  - XML input | 6 | Graham |
-|2| Task 6  - HTML text input | 4 | Swathi |
+|1| Task 1  - [JavaScript Array input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/26) | 4 | Swathi |
+|1| Task 2  - [JavaScript JSON input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/30) | 3 | Indranil |
+|1| Task 3  - [HTML nodelist](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/34) | 5 | James |
+|2| Task 4  - [CSV input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/41) | 4 | Alyssa |
+|2| Task 5  - [XML input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/38) | 6 | Graham |
+|2| Task 6  - [HTML text input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/27) | 4 | Swathi |
 |3| Task 7  - Data cache | 3 | James |
 |3| Task 8  - Data cache interface | 6 | James, Indranil |
 |4| Task 9  - Javascript output interface | 2 | Graham |
