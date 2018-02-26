@@ -22,22 +22,22 @@
 
 | Story | Task   | Estimation | Assignee |
 |---|---|---|---|
-|1| Task 1 - Javascript Array input | 4 | Swathi |
-|1| Task 2 - Javascript JSON input | 3 | Indranil |
-|1| Task 3 - HTML nodelist | 5 | James |
-|2| Task 1 - CSV input| 4 | Alyssa |
-|2| Task 2 - XML input | 6 | Graham |
-|2| Task 3 - HTML text input | 4 | Swathi |
-|3| Task 1 - Data cache | 3 | James |
-|3| Task 2 - Data cache interface | 6 | James, Indranil |
-|4| Task 1 - Javascript output interface | 2 | Graham |
-|4| Task 2 - Form output interface | 8 | James |
-|5| Task 1 - Fuzzy searching | 6 | Alyssa |
-|6| Task 1 - Text searching | 6 | Graham |
-|6| Task 2 - Searching options  | 3 | Indranil |
-|7| Task 1 - Nested Data display | 6 | James |
-|8| Task 1 - Select all checkbox | 4 | Swathi |
-|9| Task 1 - Uncheck select all box | 4 | Swathi |
+|1| Task 1  - Javascript Array input | 4 | Swathi |
+|1| Task 2  - Javascript JSON input | 3 | Indranil |
+|1| Task 3  - HTML nodelist | 5 | James |
+|2| Task 4  - CSV input| 4 | Alyssa |
+|2| Task 5  - XML input | 6 | Graham |
+|2| Task 6  - HTML text input | 4 | Swathi |
+|3| Task 7  - Data cache | 3 | James |
+|3| Task 8  - Data cache interface | 6 | James, Indranil |
+|4| Task 9  - Javascript output interface | 2 | Graham |
+|4| Task 10 - Form output interface | 8 | James |
+|5| Task 11 - Fuzzy searching | 6 | Alyssa |
+|6| Task 12 - Text searching | 6 | Graham |
+|6| Task 13 - Searching options  | 3 | Indranil |
+|7| Task 14 - Nested Data display | 6 | James |
+|8| Task 15 - Select all checkbox | 4 | Swathi |
+|9| Task 16 - Uncheck select all box | 4 | Swathi |
 
 
 ### FR1 - Data input  
