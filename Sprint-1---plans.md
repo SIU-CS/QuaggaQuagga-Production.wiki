@@ -10,13 +10,13 @@
 
 |ID    | Functional Requirement               | User Stories             | Priority |
 |------|-------------------------------       |--------------------------|----------|                            
-| FR1  | Data Input                           | Story 1 , Story 2        | 1        |
-| FR4  | Multiple Multi Selectors on one page | Story 3                  | 3        |
-| FR14 | Data Output                          | Story 4                  | 2        |
-| FR3  | Searching                            | Story 5, Story 6         | 4        |
-| FR2  | Nested Data                          | Story 7                  | 5        |
-| FR6  | Select All                           | Story 8 | 6|
-|FR7| Uncheck Select All | Story 9 | 7|
+| FR1  | [Data Input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/5)                          | Story 1 , Story 2        | 1        |
+| FR4  | [Multiple Multi Selectors on one page](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/8) | Story 3                  | 3        |
+| FR14 | [Data Output](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/18)                         | Story 4                  | 2        |
+| FR3  | [Searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/7)                            | Story 5, Story 6         | 4        |
+| FR2  | [Nested Data](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/6)                         | Story 7                  | 5        |
+| FR6  | [Select All](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/10)                           | Story 8 | 6|
+|FR7| [Uncheck Select All](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/11) | Story 9 | 7|
 
 ## Sprint Backlog : 
 
@@ -28,16 +28,16 @@
 |2| Task 4  - [CSV input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/41) | 4 | Alyssa |
 |2| Task 5  - [XML input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/38) | 6 | Graham |
 |2| Task 6  - [HTML text input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/27) | 4 | Swathi |
-|3| Task 7  - Data cache | 3 | James |
-|3| Task 8  - Data cache interface | 6 | James, Indranil |
-|4| Task 9  - Javascript output interface | 2 | Graham |
-|4| Task 10 - Form output interface | 8 | James |
-|5| Task 11 - Fuzzy searching | 6 | Alyssa |
-|6| Task 12 - Text searching | 6 | Graham |
-|6| Task 13 - Searching options  | 3 | Indranil |
-|7| Task 14 - Nested Data display | 6 | James |
-|8| Task 15 - Select all checkbox | 4 | Swathi |
-|9| Task 16 - Uncheck select all box | 4 | Swathi |
+|3| Task 7  - [Data cache](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/35) | 3 | James |
+|3| Task 8  - [Data cache interface](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/32)| 6 | James, Indranil |
+|4| Task 9  - [Javascript output interface](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/39) | 2 | Graham |
+|4| Task 10 - [Form output interface](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/36) | 8 | James |
+|5| Task 11 - [Fuzzy searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/42) | 6 | Alyssa |
+|6| Task 12 - [Text searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/40) | 6 | Graham |
+|6| Task 13 - [Searching options](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/33)  | 3 | Indranil |
+|7| Task 14 - [Nested Data display](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/37) | 6 | James |
+|8| Task 15 - [Select all checkbox](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/28) | 4 | Swathi |
+|9| Task 16 - [Uncheck select all box](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/29) | 4 | Swathi |
 
 
 ### FR1 - Data input  
