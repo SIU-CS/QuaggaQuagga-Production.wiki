@@ -1,3 +1,4 @@
-Welcome to the JS-MultiSelect wiki!
+## Welcome to the JS-MultiSelect wiki!
 
-Here you can out current sprint plans as well as what we have done. You can also find shared project specific data.
+Here you can out current sprint plans as well as who is assigned to what tasks. 
+You can also find shared project specific data and specific data formats and other project information.
