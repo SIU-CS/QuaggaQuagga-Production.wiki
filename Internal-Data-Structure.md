@@ -8,10 +8,24 @@ The name of the individual multiselect is the key and all individual data is sto
 
 Object Layout:<br/>
 <pre>{
-     "Name Of Multi-select 1": ({Data, Settings} - for Multi-select 1), 
-     "Name Of Multi-select 2": ({Data, Settings} - for Multi-select 2), 
-    
-     "Name Of Multi-select N": ({Data, Settings} - for Multi-select N) 
+     "Name Of Multi-select 1": {
+         Data: (as defined below),
+         Settings: (Settings defined by the user),
+         Element: (A Jquery Element)
+     }, 
+     "Name Of Multi-select 2": {
+         Data: (as defined below),
+         Settings: (Settings defined by the user),
+         Element: (A Jquery Element)
+     }, 
+     .
+     .
+     .
+     "Name Of Multi-select N":  {
+         Data: (as defined below),
+         Settings: (Settings defined by the user),
+         Element: (A Jquery Element)
+     }
 }</pre>
 
 ***
