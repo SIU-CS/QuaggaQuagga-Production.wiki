@@ -36,8 +36,8 @@
 |6| Task 12 - [Text searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/40) | 6 | Graham |
 |6| Task 13 - [Searching options](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/33)  | 3 | Indranil |
 |7| Task 14 - [Nested Data display](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/37) | 6 | James |
-|8| Task 15 - [Select all checkbox](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/28) | 4 | Swathi |
-|9| Task 16 - [Uncheck select all box](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/29) | 4 | Swathi |
+|8| Task 15 - [Select all checkbox](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/28) | 7 | Swathi |
+|9| Task 16 - [Uncheck select all box](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/29) | 7 | Swathi |
 
 
 ### FR1 - Data input  
@@ -239,7 +239,7 @@ Then ensure the select all is auto checked
 **Modules:**
 
 * [Select all checkbox](https://github.com/SIU-CS/JS-MultiSelect/issues/28)  
-Estimation: 4 hours  
+Estimation: 7 hours  
 Swathi  
 Dependencies: Nested Data Display, Data Cache Interface  
 
@@ -263,6 +263,6 @@ Then ensure that the select all checkbox is auto unchecked
 **Modules:**
 
 * [uncheck select all checkbox](https://github.com/SIU-CS/JS-MultiSelect/issues/29)  
-Estimation: 4 hours  
+Estimation: 7 hours  
 Swathi  
 Dependencies: Nested Data Display, Data Cache Interface                      
