@@ -42,26 +42,24 @@ id = "JS_Multiselect-" + (Name of Multiselect)
 <pre>{
     "Item 1": "Value of Item 1",
     "Item 2": {
-        "@value": "Value of Item 2",
-        "Item 2,1": "Value of Item 2,1"
+        "Item 2,1": {
+             "@value": "Value of Item 4"
+             "@selected": "Is item selected"
+             "@element": "A Jquery element"        
+        }
     },
     "Item 3": {
-        "Item 3,1": "Value of Item 3,1"
+        "Item 3,1": {
+             "@value": "Value of Item 4"
+             "@selected": "Is item selected"
+             "@element": "A Jquery element"
+        }
     }
     "Item 4": {
         "@value": "Value of Item 4"
+        "@selected": "Is item selected"
+        "@element": "A Jquery element"
     }
 }</pre>
-
-#### Explanation of what this means
-<pre>
-"Item 1" - A selectable item at level 1 with name="Item 1"
-"Item 2" - A Selectable header at level 1 with name="Item 2"
-    "Value" - The Value returned when Header 2 is selected // currently not an option
-    "Item 2,1" - A selectable item at level 2 with name="Item 2,1"
-"Item 3" - A NON-Selectable header at level 1 with name="Item 3" (Non selectable because it has no value)
-    "Item 3,1" - A selectable item at level 2 with name="Item 3,1" (Nested within a Non-Selectable header)
-"Item 4" - A selectable item at level 1 with name="Item 4", the value is not specified directly, but within the nested  object
-</pre>
 
 
