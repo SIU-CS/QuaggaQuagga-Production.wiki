@@ -40,25 +40,33 @@ id = "JS_Multiselect-" + (Name of Multiselect)
 ### The internal storage of the displayed data
 
 <pre>{
-    "Item 1": "Value of Item 1",
+    "Item 1": {
+         "@value": "Value of Item 2.1",
+         "@selected": "Is item selected",
+         "@element": "A Jquery element",
+         "@searchable": "This text is searchable for this item"  
+    }
     "Item 2": {
-        "Item 2,1": {
-             "@value": "Value of Item 4"
-             "@selected": "Is item selected"
-             "@element": "A Jquery element"        
+        "@selected": "Is item selected",
+        "@element": "A Jquery element",
+        "@searchable": "This text is searchable for this item",
+        "Item 2.1": {
+             "@value": "Value of Item 2.1",
+             "@selected": "Is item selected",
+             "@element": "A Jquery element",
+             "@searchable": "This text is searchable for this item"        
         }
     },
     "Item 3": {
-        "Item 3,1": {
-             "@value": "Value of Item 4"
-             "@selected": "Is item selected"
-             "@element": "A Jquery element"
+        "@selected": "Is item selected",
+        "@element": "A Jquery element",
+        "@searchable": "This text is searchable for this item",
+        "Item 3.1": {
+             "@value": "Value of Item 4",
+             "@selected": "Is item selected",
+             "@element": "A Jquery element",
+             "@searchable": "This text is searchable for this item"
         }
-    }
-    "Item 4": {
-        "@value": "Value of Item 4"
-        "@selected": "Is item selected"
-        "@element": "A Jquery element"
     }
 }</pre>
 
