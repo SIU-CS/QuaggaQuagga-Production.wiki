@@ -12,7 +12,7 @@
 </ul>
 ```
 #### This can be input in either pure html, or a JQuery html list
-### **Things to keep in mind:**
+### Things to keep in mind:
 1. Headers are specified by the \<li\> followed by \<ul\> tag
 2. Data is always stored in the \<li\> tag
 3. Data for headers 
