@@ -11,12 +11,14 @@ Object Layout:<br/>
      "Name Of Multi-select 1": {
          Data: (as defined below),
          Settings: (Settings defined by the user),
-         Element: (A Jquery Element)
+         Element: (A Jquery Element),
+         Title: (title to be displayed for multiselect),
      }, 
      "Name Of Multi-select 2": {
          Data: (as defined below),
          Settings: (Settings defined by the user),
          Element: (A Jquery Element)
+         Title: (title to be displayed for multiselect),
      }, 
      .
      .
@@ -25,6 +27,7 @@ Object Layout:<br/>
          Data: (as defined below),
          Settings: (Settings defined by the user),
          Element: (A Jquery Element)
+         Title: (title to be displayed for multiselect),
      }
 }</pre>
 
