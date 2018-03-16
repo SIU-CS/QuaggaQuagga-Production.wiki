@@ -25,3 +25,44 @@
     * **searchable:** the text that can also be used to match this item
     * **selected:** if this data item is pre-select (defaults to false)
 *****
+
+## Array Input Data
+#### Format Should be like : 
+
+```
+var array = [
+                { // a header
+                    "name": "Item1",
+                    "searchable": "Item1",
+                    "selected": false,
+                    "items": [
+                        { // list of items 
+                            "name": "Item1.1",
+                            "searchable": "Item1.1",
+                            "selected": false,
+                            "value" : "1.1"
+                        },
+                        { // item 1.2 is also a header 
+                            "name": "Item1.2",
+                            "searchable": "Item1.2",
+                            "selected": false,
+                            "items" : [            
+                                   {  // list of items for 1.2
+                                       "name": "Item1.2.1",
+                                       "searchable": "Item1.2.1",
+                                       "selected": false,
+                                       "value" : "1.2.1"
+                                   },
+                                   {
+                                    "name": "Item1.2.2",
+                                       "searchable": "Item1.2.2",
+                                      "selected": false,  
+                                      "value" : "1.2.2" 
+                                   }
+                                      ]
+                        }      ]      
+                },      ];
+
+```
+
+
