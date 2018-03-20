@@ -57,6 +57,7 @@ Then ensure that the multiselector accepts  JSON data,  a HTML node list or Java
 * [Javascript Array input](https://github.com/SIU-CS/JS-MultiSelect/issues/26)    
 Estimation: 4 hours  
 Swathi  
+Status : Complete
 * Javascript JSON input  
 Estimation: 3 hours    
 Indranil  
@@ -86,7 +87,8 @@ Graham
 * [HTML text input ](https://github.com/SIU-CS/JS-MultiSelect/issues/27)     
 Estimation: 4 hours  
 Swathi  
-Dependency: HTML Nodelist  
+Dependency: HTML Nodelist 
+Status : Complete 
 
 ### FR4 - Multiple multiselectors on one page  
 ### [Story 3](https://github.com/SIU-CS/JS-MultiSelect/issues/8):   
@@ -242,6 +244,7 @@ Then ensure the select all is auto checked
 Estimation: 7 hours  
 Swathi  
 Dependencies: Nested Data Display, Data Cache Interface  
+Status : Complete
 
 ### FR7 - Uncheck select all  
 ### [Story 9](https://github.com/SIU-CS/JS-MultiSelect/issues/11):    
@@ -265,4 +268,5 @@ Then ensure that the select all checkbox is auto unchecked
 * [uncheck select all checkbox](https://github.com/SIU-CS/JS-MultiSelect/issues/29)  
 Estimation: 7 hours  
 Swathi  
-Dependencies: Nested Data Display, Data Cache Interface                      
+Dependencies: Nested Data Display, Data Cache Interface
+Status : Complete                      
