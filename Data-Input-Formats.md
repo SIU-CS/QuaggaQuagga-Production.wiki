@@ -121,7 +121,6 @@ Item 1.2.1 is the item for header "Item 1.2"
           </subitem1>
           <subitem1>
                   <name>Item 1.2</name>
-                  <value>Item 1.2</value>
                   <searchable>Item 1.2</searchable>
                   <selected>false</selected>
                   <subitem2>
@@ -147,7 +146,7 @@ Item 1.2.1 is the item for header "Item 1.2"
 </data>
 ```
 ### **Things to keep in mind:**
-1. Headers are evidenced by lack of a \<value\> tag and presence of \<subitem\> tags under the \<item\> tag.
+1. Headers are evidenced by lack of a \<value\> tag and presence of \<subitemX\> tags under the \<item\> or \<subitemY\> tags.
 2. Data is always specified by the \<value\> tag
 3. Items under headers are specified by \<subitem\> tags with a number corresponding to the level of indentation of the subitem, i.e. \<subitem1\> would mean that item has one level of indentation under the header.
 4. Data for headers:
