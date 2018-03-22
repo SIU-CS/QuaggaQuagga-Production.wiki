@@ -135,3 +135,5 @@ Item 1.2.1 is the item for header "Item 1.2"
      * **searchable:** Additional text beyond the name that can be used to search for that specific item
      * **selected:** Determines whether the item will be pre-selected (false by default)
 *****
+### When Importing Images/Icons
+* An Image will always take precedence over and icon class (i.e. both will not be displayed)
