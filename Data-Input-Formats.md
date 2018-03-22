@@ -27,10 +27,9 @@
     * **searchable:** the text that can also be used to match this item
     * **selected:** if this data item is pre-select (defaults to false)
 
-```
 ## 2. Array Input Data
 #### Format Should be like : 
-
+```
 var array = [
                 { // a header
                     "name": "Item1",
