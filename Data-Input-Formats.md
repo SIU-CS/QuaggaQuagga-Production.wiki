@@ -64,7 +64,8 @@ var array = [
                 },      ];
 
 ```
-**Example: Array = [ {Item1 [{Item1.1} , {Item1.2 [ {Item 1.2.1}] } ]}, {Item 2}]**  
+**Example: Array = [ {Item1 [{Item1.1} , {Item1.2 [ {Item 1.2.1}] } ]}, {Item 2}]**
+### **Things to keep in mind:**
 Item 1 , Item 1.2 are headers  
 Item 1.1, Item 1.2 are items for header "Item 1"  
 Item 1.2.1 is the item for header "Item 1.2"  
