@@ -48,32 +48,37 @@ id = "JS_Multiselect-" + (Name of Multiselect)
          "@selected": "Is item selected",
          "@element": "A Jquery element",
          "@searchable": "This text is searchable for this item",
-         "@isHeader": "A true false value if this item is a header"
+         "@isHeader": "A true false value if this item is a header",
+         "@image": "a path to an image file"
     }
     "Item 2": {
         "@selected": "Is item selected",
         "@element": "A Jquery element",
         "@searchable": "This text is searchable for this item",
-        "@isHeader": "A true false value if this item is a header"
+        "@isHeader": "A true false value if this item is a header",
+        "@image": "a path to an image file"
         "Item 2.1": {
              "@value": "Value of Item 2.1",
              "@selected": "Is item selected",
              "@element": "A Jquery element",
              "@searchable": "This text is searchable for this item"
-             "@isHeader": "A true false value if this item is a header"      
+             "@isHeader": "A true false value if this item is a header",
+             "@image": "a path to an image file"    
         }
     },
     "Item 3": {
         "@selected": "Is item selected",
         "@element": "A Jquery element",
         "@searchable": "This text is searchable for this item",
-        "@isHeader": "A true false value if this item is a header"
+        "@isHeader": "A true false value if this item is a header",
+        "@image": "a path to an image file"
         "Item 3.1": {
              "@value": "Value of Item 4",
              "@selected": "Is item selected",
              "@element": "A Jquery element",
              "@searchable": "This text is searchable for this item"
-             "@isHeader": "A true false value if this item is a header"
+             "@isHeader": "A true false value if this item is a header",
+             "@image": "a path to an image file"
         }
     }
 }</pre>
