@@ -1,4 +1,4 @@
-## 1. HTML/JQuery node lists
+## 1. HTML String / JQuery Node / HTML Elements
 #### Input should be formatted like so:
 ```
 <ul>
@@ -11,19 +11,22 @@
     <li name="Item 2" value="2" searchable="search me" selected="false"></li>  
 </ul>
 ```
-#### This can be input in either pure html, or a JQuery html list
+#### This can be input in either and HTML string, pure HTML elements, or a JQuery HTML list
 ### **Things to keep in mind:**
-1. Headers are specified by the \<li\> followed by \<ul\> tag
-2. Data is always stored in the \<li\> tag
-3. Data for headers 
+1. String HTML should be input using the data-load-type should be HTML
+2. HTML node lists should be input using the data-load-type should be liveHTML
+3. Headers are specified by the \<li\> followed by \<ul\> tag
+4. Data is always stored in the \<li\> tag
+5. Data for headers 
     * **name:** the name displayed for the user
     * **searchable:** the text that can also be used to match this item
     * **selected:** if this data item is pre-select (defaults to false)
-4. Data for items
+6. Data for items
     * **value:** the value to be retrieved when the user selects this item
     * **name:** the name displayed for the user
     * **searchable:** the text that can also be used to match this item
     * **selected:** if this data item is pre-select (defaults to false)
+
 *****
 
 ## 2. Array Input Data
