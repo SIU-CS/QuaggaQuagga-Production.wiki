@@ -32,7 +32,6 @@
 ## 2. Array Input Data
 #### Format Should be like : 
 
-```
 var array = [
                 { // a header
                     "name": "Item1",
