@@ -13,8 +13,8 @@
 ```
 #### This can be input in either and HTML string, pure HTML elements, or a JQuery HTML list
 ### **Things to keep in mind:**
-1. String HTML should be input using the data-load-type should be HTML
-2. HTML node lists should be input using the data-load-type should be liveHTML
+1. String HTML should be input using the data-load-type="HTML"
+2. HTML node lists should be input using the data-load-type="liveHTML"
 3. Headers are specified by the \<li\> followed by \<ul\> tag
 4. Data is always stored in the \<li\> tag
 5. Data for headers 
