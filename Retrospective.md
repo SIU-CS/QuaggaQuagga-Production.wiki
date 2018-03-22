@@ -10,6 +10,6 @@
 * Continuous progress/development 
 
 ### Actions (Fix the above)
-* Meet twice a week(Monday and Wednesday @5pm)
+* Meet twice a week (Monday and Wednesday @5pm)
 * Minimum 6 hours of work per-person each week
 * Give a report of progress Tuesday and Friday of what was completed and what you will do next 
