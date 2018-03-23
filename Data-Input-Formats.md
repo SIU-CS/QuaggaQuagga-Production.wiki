@@ -8,8 +8,8 @@
         <li name="Item 1.1" value="1.1" searchable="search me" selected="false">
             <i class="fa faIcon"></i>
         </li>
-        <li name="Item 1.2" searchable="search me" selected="false" img="path/image.png"><ul>
-            <li name="Item 1.2.1" value="1.2.1" searchable="search me" selected="false" icon="fa faIconClass"></li>    
+        <li name="Item 1.2" searchable="search me" selected="false" data-img="path/image.png"><ul>
+            <li name="Item 1.2.1" value="1.2.1" searchable="search me" selected="false" data-icon="fa faIconClass"></li>    
         </ul></li>
     </ul></li>
     <li name="Item 2" value="2" searchable="search me" selected="false"></li>  
@@ -30,6 +30,9 @@
     * **name:** the name displayed for the user
     * **searchable:** the text that can also be used to match this item
     * **selected:** if this data item is pre-select (defaults to false)
+7. Importing Images and Icons
+    * When importing Images and Icons, Images always take precedence over icons
+    * The tag <img> and <i> take precedence ovar the attributes "data-img" and "data-icon"
 
 ## 2. Array Input Data
 #### Format Should be like : 
