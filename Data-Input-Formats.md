@@ -2,10 +2,14 @@
 #### Input should be formatted like so:
 ```
 <ul>
-    <li name="Item 1" searchable="search me" selected="false"><ul>
-        <li name="Item 1.1" value="1.1" searchable="search me" selected="false"></li>
-        <li name="Item 1.2" searchable="search me" selected="false"><ul>
-            <li name="Item 1.2.1" value="1.2.1" searchable="search me" selected="false"></li>    
+    <li name="Item 1" searchable="search me" selected="false">
+    <img src="path/image.png">
+    <ul>
+        <li name="Item 1.1" value="1.1" searchable="search me" selected="false">
+            <i class="fa faIcon"></i>
+        </li>
+        <li name="Item 1.2" searchable="search me" selected="false" img="path/image.png"><ul>
+            <li name="Item 1.2.1" value="1.2.1" searchable="search me" selected="false" icon="fa faIconClass"></li>    
         </ul></li>
     </ul></li>
     <li name="Item 2" value="2" searchable="search me" selected="false"></li>  
@@ -35,12 +39,14 @@ var array = [
                     "name": "Item1",
                     "searchable": "Item1",
                     "selected": false,
+                    "icon": "fa faIconClass" // icon classes to be added to the item
                     "items": [
                         { // list of items 
                             "name": "Item1.1",
                             "searchable": "Item1.1",
                             "selected": false,
-                            "value" : "1.1"
+                            "value" : "1.1",
+                            "img": "Path/Image2" // and image to be displayed
                         },
                         { // item 1.2 is also a header 
                             "name": "Item1.2",
@@ -87,11 +93,13 @@ Item 1.2.1 is the item for header "Item 1.2"
           <name>Item 1</name>
           <searchable>Item 1</searchable>
           <selected>false</selected>
+          <icon>fa faIconClasses</icon> // the classes to be applied to an icon
           <subitem1>
                   <name>Item 1.1</name>
                   <value>Item 1.1</value>
                   <searchable>Item 1.1</searchable>
                   <selected>false</selected>
+                  <image>Path/ToImage3</image> // a path to an image for this item
           </subitem1>
           <subitem1>
                   <name>Item 1.2</name>
