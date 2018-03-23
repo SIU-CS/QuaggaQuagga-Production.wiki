@@ -46,7 +46,7 @@ var array = [
                             "searchable": "Item1.1",
                             "selected": false,
                             "value" : "1.1",
-                            "img": "Path/Image2" // and image to be displayed
+                            "image": "Path/Image2" // and image to be displayed
                         },
                         { // item 1.2 is also a header 
                             "name": "Item1.2",
