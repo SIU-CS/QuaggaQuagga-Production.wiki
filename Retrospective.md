@@ -1,7 +1,7 @@
 ## Sprint 1
 
 ### What went well:
-* 80% of sprint one tasks where completed
+* 80% of sprint one tasks were completed
 * Frame work was well designed (Keep things modularized)
 
 ### What could have been improved
