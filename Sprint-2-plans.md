@@ -144,3 +144,36 @@ Then ensure there are fewer dependencies on bootstraps
 * CSS Styling 
 Estimation: 10 hours  
 Alyssa
+
+### FR13 - Popover Mutiselect  
+### [Story 15](https://github.com/SIU-CS/JS-MultiSelect/issues/70):    
+_As a_ user,  
+_I want to_ use the Popover Multiselect,  
+_So that_ I can select items that are pre-populated with better User Interface
+ 
+**Acceptance Criteria:**
+    
+* Given the web page contains a Popover Multiselect   
+	When the user clicks the select bar    
+    Then ensure that the all the items are popped over  
+
+* Given the web page contains a Popover Multiselect     
+And all the items are popped over  
+When user clicks an item   
+Then ensure that the item is added to the select bar
+
+* Given the web page contains a Popover Multiselect     
+And all the items are popped over  
+When user clicks (selects) multiples items   
+Then ensure that all the selected items are added to the select bar
+
+* Given the web page contains a Popover Multiselect     
+And all the selected items are added to the select bar
+When user deselects items by clicking X   
+Then ensure that all the deselected items are removed from the select bar
+	
+**Modules:**
+
+* Popover  
+Estimation: 8 hours  
+Swathi
