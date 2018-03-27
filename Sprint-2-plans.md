@@ -127,3 +127,20 @@ Estimation: 4 hours
 Graham  
 Dependencies: Fuzzy Searching, Text Searching, Data Cache Interface  
 
+### FR10 - Styling  
+### [Story 13 ](https://github.com/SIU-CS/JS-MultiSelect/issues/10):   
+_As a_ web developer,  
+_I want to_ have the multiselector be styled primarily with CSS,  
+_So that_ it has fewer dependencies. 
+
+**Acceptance Criteria:**  
+
+* Given that the multiselector is styled 
+	When the web developer drops in the multiselector   
+Then ensure there are fewer dependencies on bootstraps    
+
+**Modules:**
+
+* CSS Styling 
+Estimation: 10 hours  
+Alyssa
