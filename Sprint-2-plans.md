@@ -1,8 +1,7 @@
 ## Sprint Goal : 
 * Sprint planning meet to comeup with Product Backlog & Sprint Backlog
-* Basic data inputs
-* Basic data outputs
-* Basic look and feel of few requirements
+* Implement Functional Requirements left
+* Look and feel of few requirements
 * Make sure to maintain Modularity
 
 ## Product Backlog :         
@@ -10,37 +9,29 @@
 
 |ID    | Functional Requirement               | User Stories             | Priority |
 |------|-------------------------------       |--------------------------|----------|                            
-| FR1 | [Data Input]() | Story 2 | 1 |
-| FR3 | [Searching]() | Story x | x |
-| FR5 | [Multiple Column Data Display]() | Story x | x |
-| FR8 | [Sorting Multiselect Items]() | Story x | x |
-| FR9 | [Dynamic Resizing of Multiselect]() | Story x | x |
-| FR10 | [Styling]() | Story x | x |
-| FR12 | [On select/deselect notify Developer ]() | Story x | x |
-| FR13 | [Popover Multiselect]() | Story x | x |
+| FR1 | [Data Input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/5) | Story 2 | 1 |
+| FR3 | [Searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/7) | Story 5, Story 6 | x |
+| FR5 | [Multiple Column Data Display](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/9) | Story 10 | x |
+| FR8 | [Sorting Multiselect Items](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/12) | Story 11 | x |
+| FR9 | [Dynamic Resizing of Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/13) | Story 12 | x |
+| FR10 | [Styling](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/14) | Story 13 | x |
+| FR12 | [On select/deselect notify Developer](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/16) | Story 14 | x |
+| FR13 | [Popover Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/17) | Story 15 | x |
 
 ## Sprint Backlog : 
 
-| Story | Task   | Estimation | Assignee |
-|---|---|---|---|
-|1| Task 1  - [JavaScript Array input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/26) | 4 | Swathi |
-|1| Task 2  - [JavaScript JSON input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/30) | 3 | Indranil |
-|1| Task 3  - [HTML nodelist](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/34) | 5 | James |
-|2| Task 4  - [CSV input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/41) | 4 | Alyssa |
-|2| Task 5  - [XML input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/38) | 6 | Graham |
-|2| Task 6  - [HTML text input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/27) | 4 | Swathi |
-|3| Task 7  - [Data cache](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/35) | 3 | James |
-|3| Task 8  - [Data cache interface](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/32)| 6 | James, Indranil |
-|4| Task 9  - [Javascript output interface](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/39) | 2 | Graham |
-|4| Task 10 - [Form output interface](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/36) | 8 | James |
-|5| Task 11 - [Fuzzy searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/42) | 6 | Alyssa |
-|6| Task 12 - [Text searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/40) | 6 | Graham |
-|6| Task 13 - [Searching options](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/33)  | 3 | Indranil |
-|7| Task 14 - [Nested Data display](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/37) | 6 | James |
-|8| Task 15 - [Select all checkbox](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/28) | 7 | Swathi |
-|9| Task 16 - [Uncheck select all box](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/29) | 7 | Swathi |
-
-
+| Story | Task   | Estimation | Assignee | Milestone |
+|---|---|---|---|---|
+|2| Task 4  - [CSV input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/41) | 4 | Alyssa | Sprint 1|
+|5| Task 11 - [Fuzzy searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/42) | 6 | Graham | Sprint 1|
+|6| Task 12 - [Text searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/40) | 6 | Graham |Sprint 1|
+|6| Task 13 - [Searching options](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/33)  | 3 | Graham | Sprint 1|
+|10| Task 17 - Multiple Column Data Display | |James | Sprint 2|
+|11| Task 18 - Sorting Multiselect Items | |Indranil | Sprint 2|
+|12| Task 19 - Dynamic Resizing of Multiselect | | James, Swathi| Sprint 2|
+|13| Task 20 - Styling | 10| Alyssa| Sprint 2|
+|14| Task 21 - On select/deselect notify Developer | |Indranil | Sprint 2|
+|15| Task 22 - Popover Multiselect | 10 | Swathi| Sprint 2|
 ### FR1 - Data input  
 ### [Story 1 ](https://github.com/SIU-CS/JS-MultiSelect/issues/5):  
 _As a_ web developer,  
