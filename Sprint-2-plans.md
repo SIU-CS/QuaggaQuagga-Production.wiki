@@ -12,12 +12,12 @@
 | FR1 | [Data Input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/5) | Story 2 | 1|
 | FR14 | [Data Output](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/18)                         | Story 4 | 2 | 
 | FR3 | [Searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/7) | Story 5, Story 6 | 3 |
-| FR5 | [Multiple Column Data Display](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/9) | Story 10 | x |
-| FR8 | [Sorting Multiselect Items](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/12) | Story 11 | x |
-| FR9 | [Dynamic Resizing of Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/13) | Story 12 | x |
-| FR10 | [Styling](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/14) | Story 13 | x |
-| FR12 | [On select/deselect notify Developer](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/16) | Story 14 | x |
-| FR13 | [Popover Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/17) | Story 15 | x |
+| FR5 | [Multiple Column Data Display](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/9) | Story 10 | 4 |
+| FR8 | [Sorting Multiselect Items](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/12) | Story 11 | 8 |
+| FR9 | [Dynamic Resizing of Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/13) | Story 12 | 5 |
+| FR10 | [Styling](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/14) | Story 13 | 9 |
+| FR12 | [On select/deselect notify Developer](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/16) | Story 14 | 7 |
+| FR13 | [Popover Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/17) | Story 15 | 6 |
 
 ## Sprint Backlog : 
 
