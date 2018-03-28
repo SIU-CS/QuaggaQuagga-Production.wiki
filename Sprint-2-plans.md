@@ -248,7 +248,7 @@ Then ensure that only those items that has an exact match in the content searche
 Estimation: 10 hours  
 Swathi
 
-* Popover with search enabled
-Estimation: 8 hours
-Swathi
-Dependencies: Sprint 1 , Searching, Sorting
+* Popover with search enabled  
+Estimation: 6 hours  
+Swathi  
+Dependencies: Sprint 1 , Searching, Sorting  
