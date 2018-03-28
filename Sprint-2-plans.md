@@ -140,9 +140,35 @@ Then ensure there is no confusion about which heading those items belong to
 	
 **Modules:**
 
-* Multiple Column Data Display
-Estimation: 10 hours
-Developer: James
+* Multiple Column Data Display<br>
+Estimation: 10 hours<br>
+Developer: James<br>
+Dependencies: Sprint 1 (Completed)
+
+### FR8 - Sorting Multiselect Items
+### [Story 11](https://github.com/SIU-CS/JS-MultiSelect/issues/66):    
+_As a_ user,<br>
+_I want_ sort data,<br>
+_So that_ I can find the items I need easily
+ 
+**Acceptance Criteria:**
+    
+* Given the multiselect contains nested data
+When sorting is enabled
+Then ensure the data is sorted by heading first then by items under the heading 
+
+* Given the multiselect contains data
+When sorting is enabled
+Then ensure the data sorting options below can be selected by the developer:
+    * Sort alphabetically
+    * Sort Numerically
+    * Developer defined sort
+	
+**Modules:**
+
+* Sorting Multiselect Items<br>
+Estimation: 10 hours<br>
+Developer: Indranil<br>
 Dependencies: Sprint 1 (Completed)
 
 ### FR10 - Styling  
