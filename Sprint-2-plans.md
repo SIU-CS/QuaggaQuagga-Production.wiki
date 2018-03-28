@@ -11,7 +11,7 @@
 |------|-------------------------------       |--------------------------|----------|                            
 | FR1 | [Data Input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/5) | Story 2 | 1|
 | FR14 | [Data Output](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/18)                         | Story 4 | 2 | 
-| FR3 | [Searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/7) | Story 5, Story 6 | 3 |
+| FR3 | [Searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/7) | Story 5, 6, 16 | 3 |
 | FR5 | [Multiple Column Data Display](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/9) | Story 10 | 4 |
 | FR8 | [Sorting Multiselect Items](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/12) | Story 11 | 8 |
 | FR9 | [Dynamic Resizing of Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/13) | Story 12 | 5 |
@@ -119,6 +119,22 @@ input string and the search list is less than 100%
 Estimation: 4 hours  
 Graham  
 Dependencies: Data Cache Interface  
+
+
+### [Story 16 ](https://github.com/SIU-CS/JS-MultiSelect/issues/33):    
+_As a_ developer,  
+_I want to_ give users of the multiselect multiple searching options,  
+_So that_ they can more accurately decide how the searching goes
+  
+**Acceptance Criteria:**
+
+* Given the web page contains a search bar  
+	When the developer wants to specify the accuracy and type of searching capability
+Then ensure that the user searches under the conditions specified by the developer
+
+
+**Modules:**
+
 * Searching Options  
 Estimation: 4 hours  
 Graham  
