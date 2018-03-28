@@ -24,8 +24,7 @@
 | Story | Task   | Estimation | Assignee |
 |---|---|---|---|
 |2| Task 4  - [CSV input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/41) | 4 | Alyssa | 
-|4| Task 9  - [Javascript output interface](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/39) | 2 | Graham |
-|4| Task 10 - [Form output interface](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/36) | 4 | James |
+|4| Task 9  - [Javascript output interface](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/39) | 2 | James |
 |5| Task 11 - [Fuzzy searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/42) | 4 | Graham | 
 |6| Task 12 - [Text searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/40) | 4 | Graham |
 |6| Task 13 - [Searching options](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/33)  | 3 | Graham | 
@@ -72,10 +71,6 @@ Then ensure the selected data should be submittal using HTML form
 
 * Javascript output interface  
 Estimation: 2 hours  
-Graham  
-
-* Form output interface (on form submit)  
-Estimation: 4 hours  
 James  
 
 ### FR3 - Searching  
@@ -125,7 +120,30 @@ Dependencies: Data Cache Interface
 * Searching Options  
 Estimation: 4 hours  
 Graham  
-Dependencies: Fuzzy Searching, Text Searching, Data Cache Interface  
+Dependencies: Fuzzy Searching, Text Searching, Data Cache Interface
+
+### FR5 - Multiple Column Data Display
+### [Story 10](https://github.com/SIU-CS/JS-MultiSelect/issues/65):    
+_As a_ user, <br>
+_I want_ multiple column data display, <br>
+_So that_ I can see more clearly all of the options provided by the multiselect.
+ 
+**Acceptance Criteria:**
+    
+* Given the multiselect contains nested data with expand and collapse buttons
+When the user clicks on either of these buttons
+Then ensure the user is able to expand or collapse headings to view/select items in it  
+
+* Given the multiselect contains nested data with multiple headings and items in it
+When the user clicks the expand button of any heading
+Then ensure there is no confusion about which heading those items belong to
+	
+**Modules:**
+
+* Multiple Column Data Display
+Estimation: 10 hours
+Developer: James
+Dependencies: Sprint 1 (Completed)
 
 ### FR10 - Styling  
 ### [Story 13 ](https://github.com/SIU-CS/JS-MultiSelect/issues/10):   
