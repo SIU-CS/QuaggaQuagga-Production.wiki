@@ -34,7 +34,7 @@
 |13| Task 20 - [Styling](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/68) | 10| Alyssa| 
 |14| Task 21 - [On select/deselect notify Developer](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/69) | 4|Indranil | 
 |15| Task 22 - [Popover Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/70) | 10 | Swathi|
-|15| Task 23 - [Popover Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/71) | 6 | Swathi|  
+|15| Task 23 - [Popover Multiselect with Searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/71) | 6 | Swathi|  
 
 ### FR1 - Data input  
 ### [Story 2](https://github.com/SIU-CS/JS-MultiSelect/issues/5):    
