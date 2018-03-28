@@ -189,6 +189,25 @@ Then ensure there are fewer dependencies on bootstraps
 Estimation: 10 hours  
 Alyssa
 
+### FR12 - On select/deselect notify Developer
+### [Story 14](https://github.com/SIU-CS/JS-MultiSelect/issues/69):    
+_As a_ developer,<br>
+_I want_ to be notified when a user selects/deselects and item,<br>
+_So that_ I can design a responsive web page
+ 
+**Acceptance Criteria:**
+    
+* Given the multiselect contains data<br>
+When the user selects/deselects and item<br>
+Then ensure the selected items information is transferred to the developer
+	
+**Modules:**
+
+* On select/deselect notify Developer<br>
+Estimation: 4 hours<br>
+Developer: Indranil<br>
+Dependencies: Sprint 1 (Completed)
+
 ### FR13 - Popover Mutiselect  
 ### [Story 15](https://github.com/SIU-CS/JS-MultiSelect/issues/70):    
 _As a_ user,  
