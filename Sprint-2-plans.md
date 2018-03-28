@@ -17,7 +17,7 @@
 | FR9 | [Dynamic Resizing of Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/13) | Story 12 | 5 |
 | FR10 | [Styling](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/14) | Story 13 | 9 |
 | FR12 | [On select/deselect notify Developer](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/16) | Story 14 | 7 |
-| FR13 | [Popover Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/17) | Story 15 | 6 |
+| FR13 | [Popover Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/17) | Story 15  | 6 |
 
 ## Sprint Backlog : 
 
@@ -33,7 +33,9 @@
 |12| Task 19 - [Dynamic Resizing of Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/67) | | James, Swathi| 
 |13| Task 20 - [Styling](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/68) | 10| Alyssa| 
 |14| Task 21 - [On select/deselect notify Developer](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/69) | |Indranil | 
-|15| Task 22 - [Popover Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/70) | 8 | Swathi| 
+|15| Task 22 - [Popover Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/70) | 10 | Swathi|
+|15| Task 23 - [Popover Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/71) | 8 | Swathi|  
+
 ### FR1 - Data input  
 ### [Story 2](https://github.com/SIU-CS/JS-MultiSelect/issues/5):    
 _As a_ web developer,  
@@ -217,8 +219,8 @@ _So that_ I can select items that are pre-populated with better User Interface
 **Acceptance Criteria:**
     
 * Given the web page contains a Popover Multiselect   
-	When the user clicks the select bar    
-    Then ensure that the all the items are popped over  
+When the user clicks the select bar    
+Then ensure that the all the items are popped over  
 
 * Given the web page contains a Popover Multiselect     
 And all the items are popped over  
@@ -234,9 +236,19 @@ Then ensure that all the selected items are added to the select bar
 And all the selected items are added to the select bar
 When user deselects items by clicking X   
 Then ensure that all the deselected items are removed from the select bar
+
+* Given the web page contains a Popover Multiselect   
+When the user clicks the select bar 
+And inputs any search string   
+Then ensure that only those items that has an exact match in the content searched are popped over  
 	
 **Modules:**
 
 * Popover  
-Estimation: 8 hours  
+Estimation: 10 hours  
 Swathi
+
+* Popover with search enabled
+Estimation: 8 hours
+Swathi
+Dependencies: Sprint 1 , Searching, Sorting
