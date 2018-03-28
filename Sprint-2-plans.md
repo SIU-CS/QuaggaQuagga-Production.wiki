@@ -27,14 +27,14 @@
 |4| Task 9  - [Javascript output interface](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/39) | 2 | James |
 |5| Task 11 - [Fuzzy searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/42) | 4 | Graham | 
 |6| Task 12 - [Text searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/40) | 4 | Graham |
-|6| Task 13 - [Searching options](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/33)  | 3 | Graham | 
-|10| Task 17 - [Multiple Column Data Display](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/65) | |James | 
-|11| Task 18 - [Sorting Multiselect Items](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/66) | |Indranil | 
-|12| Task 19 - [Dynamic Resizing of Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/67) | | James, Swathi| 
+|6| Task 13 - [Searching options](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/33)  | 4 | Graham | 
+|10| Task 17 - [Multiple Column Data Display](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/65) |10 |James | 
+|11| Task 18 - [Sorting Multiselect Items](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/66) | 10|Indranil | 
+|12| Task 19 - [Dynamic Resizing of Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/67) |10 | James, Swathi| 
 |13| Task 20 - [Styling](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/68) | 10| Alyssa| 
-|14| Task 21 - [On select/deselect notify Developer](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/69) | |Indranil | 
+|14| Task 21 - [On select/deselect notify Developer](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/69) | 4|Indranil | 
 |15| Task 22 - [Popover Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/70) | 10 | Swathi|
-|15| Task 23 - [Popover Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/71) | 8 | Swathi|  
+|15| Task 23 - [Popover Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/71) | 6 | Swathi|  
 
 ### FR1 - Data input  
 ### [Story 2](https://github.com/SIU-CS/JS-MultiSelect/issues/5):    
