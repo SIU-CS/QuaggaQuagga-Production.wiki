@@ -43,44 +43,51 @@ id = "JS_Multiselect-" + (Name of Multiselect)
 ### The internal storage of the displayed data
 
 <pre>{
-    "Item 1": {
+    [
+    {
+         "@name": "Item 1",
          "@value": "Value of Item 2.1",
          "@selected": "Is item selected",
          "@element": "A Jquery element",
          "@searchable": "This text is searchable for this item",
          "@isHeader": "A true false value if this item is a header",
          "@image": "a path to an image file"
-    }
-    "Item 2": {
+    },
+    {
+        "@name": "Item 2",
         "@selected": "Is item selected",
         "@element": "A Jquery element",
         "@searchable": "This text is searchable for this item",
         "@isHeader": "A true false value if this item is a header",
         "@image": "a path to an image file"
-        "Item 2.1": {
+        "@children": [{
+             "@name": "Item 2.1",
              "@value": "Value of Item 2.1",
              "@selected": "Is item selected",
              "@element": "A Jquery element",
              "@searchable": "This text is searchable for this item"
              "@isHeader": "A true false value if this item is a header",
              "@image": "a path to an image file"    
-        }
+        }]
     },
-    "Item 3": {
+    {
+        "@name": "Item 3"
         "@selected": "Is item selected",
         "@element": "A Jquery element",
         "@searchable": "This text is searchable for this item",
         "@isHeader": "A true false value if this item is a header",
         "@image": "a path to an image file"
-        "Item 3.1": {
+        "@children": [{
+             "@name": "Item 3.1",
              "@value": "Value of Item 4",
              "@selected": "Is item selected",
              "@element": "A Jquery element",
              "@searchable": "This text is searchable for this item"
              "@isHeader": "A true false value if this item is a header",
              "@image": "a path to an image file"
-        }
+        }]
     }
+    ]
 }</pre>
 
 
