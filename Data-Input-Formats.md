@@ -146,3 +146,56 @@ Item 1.2.1 is the item for header "Item 1.2"
 *****
 ### When Importing Images/Icons
 * An Image will always take precedence over and icon class (i.e. both will not be displayed)
+## 5. JSON Input Data
+#### Format Should be like : 
+```
+var array = [
+                { // a header
+                    "name": "Item1",
+                    "searchable": "Item1",
+                    "selected": false,
+                    "items": [
+                        { // list of items 
+                            "name": "Item1.1",
+                            "searchable": "Item1.1",
+                            "selected": false,
+                            "value" : "1.1",
+                            "image": "Path/Image2" // and image to be displayed
+                        },
+                        { // item 1.2 is also a header 
+                            "name": "Item1.2",
+                            "searchable": "Item1.2",
+                            "selected": false,
+                            "items" : [            
+                                   {  // list of items for 1.2
+                                       "name": "Item1.2.1",
+                                       "searchable": "Item1.2.1",
+                                       "selected": false,
+                                       "value" : "1.2.1"
+                                   },
+                                   {
+                                    "name": "Item1.2.2",
+                                       "searchable": "Item1.2.2",
+                                      "selected": false,  
+                                      "value" : "1.2.2" 
+                                   }
+                                      ]
+                        }      ]      
+                },      ];
+
+```
+**Example: JSON = [ {Item1 [{Item1.1} , {Item1.2 [ {Item 1.2.1}] } ]}, {Item 2}]**
+### **Things to keep in mind:**
+Item 1 , Item 1.2 are headers  
+Item 1.1, Item 1.2 are items for header "Item 1"  
+Item 1.2.1 is the item for header "Item 1.2"  
+1. Data is always stored in Items within the header
+2. Data for headers 
+    * **name:** the name displayed for the user
+    * **searchable:** the text that can also be used to match this item
+    * **selected:** if this data item is pre-select (defaults to false)
+3. Data for items
+    * **value:** the value to be retrieved when the user selects this item
+    * **name:** the name displayed for the user
+    * **searchable:** the text that can also be used to match this item
+    * **selected:** if this data item is pre-select (defaults to false)
