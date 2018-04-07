@@ -149,7 +149,7 @@ Item 1.2.1 is the item for header "Item 1.2"
 ## 5. JSON Input Data
 #### Format Should be like : 
 ```
-var array = [
+var JSONDATA = [
                 { // a header
                     "name": "Item1",
                     "searchable": "Item1",
