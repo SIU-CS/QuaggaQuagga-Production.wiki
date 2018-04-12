@@ -35,7 +35,7 @@
 
 ### Status of the Actions - Sprint 1
 * Pretty satisfied
-* Can just have one report on 
+* Can just have one report on Tuesday
 * Meetings were helpful 
 * Could see Continuous progress 
 
