@@ -94,6 +94,7 @@ Item 1.2.1 is the item for header "Item 1.2"
 <data>
      <item>
           <name>Item 1</name>
+          <value>Item 1</value>
           <searchable>Item 1</searchable>
           <selected>false</selected>
           <icon>fa faIconClasses</icon> // the classes to be applied to an icon
