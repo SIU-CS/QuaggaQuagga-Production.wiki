@@ -8,12 +8,17 @@
 
 
 |ID    | Functional Requirement               | User Stories             | Priority |
-|------|-------------------------------       |--------------------------|----------|                            
+|------|-------------------------------       |--------------------------|----------|
+| FR1 | [Ability to add new data after page load](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/87) | Story 18 | 1 |                           
 | FR3 | [Searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/7) | Story 5, 6, 16 | 3 |
 | FR10 | [Styling](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/14) | Story 13 | 9 |
 | FR12 | [On select/deselect notify Developer](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/16) | Story 14 | 7 |
 | FR13 | [Popover Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/17) | Story 15  | 6 |
 
+|ID    | Non-Functional Requirement               | User Stories             | Priority |
+|------|-------------------------------       |--------------------------|----------|     
+| NFR3 | [Optimization](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/88) | Story 17 | -1 |
+| NFR5 | [Compile to one JS file and one CSS file](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/86) | Story 19, 20 | -1 |       
 ## Sprint Backlog : 
 
 | Story | Task   | Estimation | Assignee |
