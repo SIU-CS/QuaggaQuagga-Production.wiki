@@ -139,11 +139,30 @@ Item 1.2.1 is the item for header "Item 1.2"
      * **name:** The name as it will appear in the multiselect
      * **searchable:** Additional text beyond the name that can be used to search for that specific item
      * **selected:** Determines whether the item will be pre-selected (false by default)
-5. Data for items and subitems:
+4. Data for items and subitems:
      * **value:** The value retrieved when the item is selected
      * **name:** The name as it will appear in the multiselect
      * **searchable:** Additional text beyond the name that can be used to search for that specific item
      * **selected:** Determines whether the item will be pre-selected (false by default)
+## 4. CSV Input
+#### Input should be formatted like so:
+```
+'"h1", "value1", "searchable1", "selected1", "path/to/image", "icon classes"'\n
+'"h6", "value2", "searchable2", "selected2", "path/to/image", "icon classes"'\n
+'"h1.h2", "value3", "searchable3", "selected3", "path/to/image", "icon classes"'\n
+'"h1.h4", "value4", "searchable4", "selected4", "path/to/image", "icon classes"'\n
+'"h1.h2.h3", "value5", "searchable5", "selected5", "path/to/image", "icon classes"'\n
+```
+### **Things to keep in mind:**
+1. The names of nested items must be formatted in the style of h1.h2.h3, h1.h2.h4, etc.
+2. A new line character is needed to separate the value of different headers/items.
+3. Data for headers/items:
+     * **value:** The value retrieved when the item is selected, inconsequential for headers
+     * **name:** The name as it will appear in the multiselect
+     * **searchable:** Additional text beyond the name that can be used to search for that specific item
+     * **selected:** Determines whether the item will be pre-selected (false by default)
+     * **path/to/image:** The file path to the location of the image for the icon
+     * **icon classes:** Determines the icon for the header/item via icon class
 *****
 ### When Importing Images/Icons
 * An Image will always take precedence over and icon class (i.e. both will not be displayed)
