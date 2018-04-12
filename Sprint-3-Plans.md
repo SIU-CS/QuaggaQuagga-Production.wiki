@@ -24,7 +24,7 @@
 | Story | Task   | Estimation | Assignee |
 |---|---|---|---|
 |5| Task 11 - [Fuzzy searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/42) | 4 | Graham |   
-|13| Task 20 - [Styling](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/68) | 10| Alyssa| 
+|13| Task 20 - [Styling](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/68) | 10| Alyssa, Graham| 
 |14| Task 21 - [On select/deselect notify Developer](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/69) | 4|Indranil | 
 |15| Task 22 - [Popover Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/70) | 10 | Swathi|
 |15| Task 23 - [Popover Multiselect with Searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/71) | 6 | Swathi|
