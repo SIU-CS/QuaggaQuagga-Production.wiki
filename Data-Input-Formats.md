@@ -88,7 +88,7 @@ Item 1.2.1 is the item for header "Item 1.2"
     * **name:** the name displayed for the user
     * **searchable:** the text that can also be used to match this item
     * **selected:** if this data item is pre-select (defaults to false)
-## 4. XML Input
+## 3. XML Input
 ### Input should be formatted along the lines of the following:
 ```
 <data>
@@ -97,30 +97,30 @@ Item 1.2.1 is the item for header "Item 1.2"
           <searchable>Item 1</searchable>
           <selected>false</selected>
           <icon>fa faIconClasses</icon> // the classes to be applied to an icon
-          <subitem1>
+          <item>
                   <name>Item 1.1</name>
                   <value>Item 1.1</value>
                   <searchable>Item 1.1</searchable>
                   <selected>false</selected>
                   <image>Path/ToImage3</image> // a path to an image for this item
-          </subitem1>
-          <subitem1>
+          </item>
+          <item>
                   <name>Item 1.2</name>
                   <searchable>Item 1.2</searchable>
                   <selected>false</selected>
-                  <subitem2>
+                  <item>
                           <name>Item 1.2.1</name>
                           <value>Item 1.2.1</value>
                           <searchable>Item 1.2.1</searchable>
                           <selected>false</selected>
-                  </subitem2>
-                  <subitem2>
+                  </item>
+                  <item>
                           <name>Item 1.2.2</name>
                           <value>Item 1.2.2</value>
                           <searchable>Item 1.2.2</searchable>
                           <selected>false</selected>
-                  </subitem2>
-          </subitem1>
+                  </item>
+          </item>
      </item>
      <item>
           <name>Item 2</name>
@@ -133,8 +133,8 @@ Item 1.2.1 is the item for header "Item 1.2"
 ### **Things to keep in mind:**
 1. Headers are evidenced by lack of a \<value\> tag and presence of \<subitemX\> tags under the \<item\> or \<subitemY\> tags.
 2. Data is always specified by the \<value\> tag
-3. Items under headers are specified by \<subitem\> tags with a number corresponding to the level of indentation of the subitem, i.e. \<subitem1\> would mean that item has one level of indentation under the header.
-4. Data for headers:
+3. Data for headers:
+     * **value:** The value retrieved when the item is selected
      * **name:** The name as it will appear in the multiselect
      * **searchable:** Additional text beyond the name that can be used to search for that specific item
      * **selected:** Determines whether the item will be pre-selected (false by default)
