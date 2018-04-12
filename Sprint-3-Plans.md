@@ -1,8 +1,8 @@
 ## Sprint Goal : 
-* Sprint planning meet to comeup with Product Backlog & Sprint Backlog
-* Implement Functional Requirements left
-* Look and feel of few requirements
-* Make sure to maintain Modularity
+* Understanding the architecture well - how the system works as a whole. 
+* Being more results driven
+* Have a meeting just specifically for architecture
+* Use SLACK - create a work-space 
 
 ## Product Backlog :         
 
