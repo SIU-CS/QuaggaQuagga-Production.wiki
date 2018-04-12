@@ -21,7 +21,7 @@
 ### What went well:
 * 80% of sprint two tasks were completed
 * Team Communication 
-* Meetings were more productive than the last sprint
+* Meetings were more productive than last sprint
 
 ### What could have been improved
 * Software architecture clarity
