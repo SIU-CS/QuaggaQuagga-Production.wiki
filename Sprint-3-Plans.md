@@ -9,7 +9,7 @@
 
 |ID    | Functional Requirement               | User Stories             | Priority |
 |------|-------------------------------       |--------------------------|----------|
-| FR1 | [Ability to add new data after page load](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/5) | Story 18 | 1 |                           
+| FR1 | [Data Input](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/5) | Story 18 | 1 |                           
 | FR3 | [Searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/7) | Story 5, 6, 16 | 3 |
 | FR10 | [Styling](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/14) | Story 13 | 9 |
 | FR12 | [On select/deselect notify Developer](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/16) | Story 14 | 7 |
@@ -17,8 +17,8 @@
 
 |ID    | Non-Functional Requirement               | User Stories             | Priority | 
 |------|-------------------------------       |--------------------------|----------|     
-| NFR3 | [Optimization](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/21) | Story 17 | -1 |
-| NFR5 | [Compile to one JS file and one CSS file](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/23) | Story 19, 20 | -1 |        
+| NFR3 | [Multiselect Load Time](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/21) | Story 17 | -1 |
+| NFR5 | [Multiselect Plug and Play](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/23) | Story 19, 20 | -1 |        
 ## Sprint Backlog : 
 
 | Story | Task   | Estimation | Assignee |
@@ -29,8 +29,8 @@
 |15| Task 22 - [Popover Multiselect](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/70) | 10 | Swathi|
 |15| Task 23 - [Popover Multiselect with Searching](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/71) | 6 | Swathi|
 |17| Task 24 - [Optimization](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/88) | 6 | Indranil|  
-|18| Task 25 - [Ability to add new data after page load](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/87) | 4 | James|
-|17| Task 24 - [Compile to one JS file and one CSS file](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/86) | 8 | James|  
+|18| Task 25 - [Ability to add new data after page load](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/87) | 8 | James|
+|19| Task 24 - [Compile to one JS file and one CSS file](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/86) | 8 | James|  
 
 ### FR3 - Searching  
 ### [Story 5 ](https://github.com/SIU-CS/JS-MultiSelect/issues/7):   
@@ -136,3 +136,68 @@ Dependencies: Sprint 1 , Searching, Sorting
 
 **Wireframe for Popover Multiselect**  
 ![Popover Mulyiselect](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/C3b6810fb21e977e3ea4ff8995a8bb336/projects/D59488a12a0fd5f3b6262fe1a441ab1c9/pages/5f2aab4022ec446e96043ade7fbd2793/image/5f2aab4022ec446e96043ade7fbd2793.png)
+
+### NFR 3 - Multiselect Load Time
+### [Story 17](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/88):    
+_As a_ user,  
+_I want_ my webpage to load quickly,  
+_So that_ I don't have to wait for the web page to load
+ 
+**Acceptance Criteria:**
+    
+* Given the multiselect contains data  
+When the user loads the page  
+Then ensure the wait time is minimized
+	
+**Modules:**
+
+* Optimization  
+Estimation: 6 hours  
+Developer: Indranil  
+Dependencies: None
+
+### FR 1 - Data Input
+### [Story 18](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/87):    
+_As a_ developer,  
+_I want_ to be able to asynchronously load my data into the multiselect,  
+_So that_ I can have greater flexibility in my design
+ 
+**Acceptance Criteria:**
+    
+* Given the multiselect is loaded on the page  
+When the developer gives new data  
+Then ensure the data appears in the multiselect
+
+* Given the multiselect is loaded on the page  
+When the developer gives new data  
+Then ensure the new data is sorted when displayed
+
+* Given the multiselect is loaded on the page  
+When the developer gives new data  
+Then ensure the selected elements are selected on the page 
+	
+**Modules:**
+
+* Ability to add new data after page load  
+Estimation: 8 hours  
+Developer: James  
+Dependencies: Sprint 1/2 (Completed)
+
+### NFR 5 - Multiselect Plug and Play
+### [Story 19](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/86):    
+_As a_ developer,  
+_I want_ only one JavaScript and one CSS file when loading a component,  
+_So that_ I can load the multiselect files onto my page easily  
+ 
+**Acceptance Criteria:**
+    
+* Given there is JavaScript and CSS file in the project    
+When the user downloads the multiselect  
+Then ensure the number of files need are one CSS file and one JavaScript file 
+	
+**Modules:**
+
+* Compile to one JS file and one CSS file  
+Estimation: 8 hours  
+Developer: James  
+Dependencies: None
