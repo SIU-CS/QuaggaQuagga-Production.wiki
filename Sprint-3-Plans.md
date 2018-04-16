@@ -101,28 +101,23 @@ _So that_ I can select items that are pre-populated with better User Interface
     
 * Given the web page contains a Popover Multiselect   
 When the user clicks the select bar    
-Then ensure that the all the items are popped over  
+Then ensure that the all the items are displayed  
 
 * Given the web page contains a Popover Multiselect     
-And all the items are popped over  
-When user clicks an item   
+And all the items are displayed  
+When user selects an item   
 Then ensure that the item is added to the select bar
-
-* Given the web page contains a Popover Multiselect     
-And all the items are popped over  
-When user clicks (selects) multiples items   
-Then ensure that all the selected items are added to the select bar
 
 * Given the web page contains a Popover Multiselect     
 And all the selected items are added to the select bar
 When user deselects items by clicking X   
-Then ensure that all the deselected items are removed from the select bar
+Then ensure that all the deselected items are removed from the select bar and also deselected from the list
 
 * Given the web page contains a Popover Multiselect   
 When the user clicks the select bar 
 And inputs any search string   
-Then ensure that only those items that has an exact match in the content searched are popped over  
-	
+Then ensure that only those items that has an exact match in the content searched are displayed
+
 **Modules:**
 
 * Popover  
@@ -135,8 +130,7 @@ Swathi
 Dependencies: Sprint 1 , Searching, Sorting  
 
 **Wireframe for Popover Multiselect**  
-![Popover Mulyiselect](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/C3b6810fb21e977e3ea4ff8995a8bb336/projects/D59488a12a0fd5f3b6262fe1a441ab1c9/pages/5f2aab4022ec446e96043ade7fbd2793/image/5f2aab4022ec446e96043ade7fbd2793.png)
-
+![Popover](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/C3b6810fb21e977e3ea4ff8995a8bb336/projects/D59488a12a0fd5f3b6262fe1a441ab1c9/pages/Dc21d2fc6c8d193b8b67cd7170627ad28/image/Dc21d2fc6c8d193b8b67cd7170627ad28.png)
 ### NFR 3 - Multiselect Load Time
 ### [Story 17](https://github.com/SIU-CS/QuaggaQuagga-Production/issues/88):    
 _As a_ user,  
