@@ -236,28 +236,23 @@ _So that_ I can select items that are pre-populated with better User Interface
     
 * Given the web page contains a Popover Multiselect   
 When the user clicks the select bar    
-Then ensure that the all the items are popped over  
+Then ensure that the all the items are displayed  
 
 * Given the web page contains a Popover Multiselect     
-And all the items are popped over  
-When user clicks an item   
+And all the items are displayed  
+When user selects an item   
 Then ensure that the item is added to the select bar
 
 * Given the web page contains a Popover Multiselect     
-And all the items are popped over  
-When user clicks (selects) multiples items   
-Then ensure that all the selected items are added to the select bar
-
-* Given the web page contains a Popover Multiselect     
-And all the selected items are added to the select bar
+And all the selected items are added to the select bar  
 When user deselects items by clicking X   
-Then ensure that all the deselected items are removed from the select bar
+Then ensure that all the deselected items are removed from the select bar and also deselected from the list
 
 * Given the web page contains a Popover Multiselect   
 When the user clicks the select bar 
 And inputs any search string   
-Then ensure that only those items that has an exact match in the content searched are popped over  
-	
+Then ensure that only those items that has an exact match in the content searched are displayed
+
 **Modules:**
 
 * Popover  
