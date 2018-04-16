@@ -109,7 +109,7 @@ When user selects an item
 Then ensure that the item is added to the select bar
 
 * Given the web page contains a Popover Multiselect     
-And all the selected items are added to the select bar
+And all the selected items are added to the select bar  
 When user deselects items by clicking X   
 Then ensure that all the deselected items are removed from the select bar and also deselected from the list
 
@@ -123,11 +123,12 @@ Then ensure that only those items that has an exact match in the content searche
 * Popover  
 Estimation: 10 hours  
 Swathi
+Dependencies: Sprint 2
 
 * Popover with search enabled  
 Estimation: 6 hours  
 Swathi  
-Dependencies: Sprint 1 , Searching, Sorting  
+Dependencies: Sprint 2 , Searching, Sorting  
 
 **Wireframe for Popover Multiselect**  
 ![Popover](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/C3b6810fb21e977e3ea4ff8995a8bb336/projects/D59488a12a0fd5f3b6262fe1a441ab1c9/pages/Dc21d2fc6c8d193b8b67cd7170627ad28/image/Dc21d2fc6c8d193b8b67cd7170627ad28.png)
